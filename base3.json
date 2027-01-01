@@ -2,7 +2,7 @@
 	"manifestVersion": 1,
 	"name": "BlueskyCommunication",
 	"namespace": "Base3\\BlueskyCommunication",
-	"version": "5.0.0",
+	"version": "5.0.1",
 	"description": "Bluesky image publishing using AT Protocol service-account sessions.",
 	"license": "GPL-3.0-or-later",
 	"repository": "https://github.com/ddbase3/BlueskyCommunication",

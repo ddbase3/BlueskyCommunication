@@ -106,7 +106,7 @@ final class BlueskyPublisherTest extends TestCase {
 		self::assertSame('app.bsky.feed.post', $payload['collection']);
 		self::assertTrue($payload['validate']);
 		$r = $payload['record'];
-		self::assertSame("🩰 Élena #dance\n@other.bsky.social\nPhoto https://example.com/photo\n#ballet", $r['text']);
+		self::assertSame("🩰 Élena #dance\n@other.bsky.social\nPhoto https://example.com/photo\n\n#ballet", $r['text']);
 		self::assertSame('Photo description', $r['embed']['images'][0]['alt']);
 		self::assertSame(['width'=>1,'height'=>1], $r['embed']['images'][0]['aspectRatio']);
 		self::assertSame(self::BLOB, $r['embed']['images'][0]['image']['ref']['$link']);

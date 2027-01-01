@@ -63,3 +63,7 @@ tests optionally set BASE3_TEST_CORE. Run PHPUnit with test/bootstrap.php.
 Mock HTTP covers actual payloads, rich-text byte offsets, album order,
 confirmed status/delete, changed identity, revoked password, session
 cleanup, invalid media and ambiguous outcomes. No live token or test DB.
+
+Appended hashtags are separated from preceding post text by one blank line.
+The full composed text, including both newlines, is checked against the
+platform limit. A hashtag-only post has no leading blank line.

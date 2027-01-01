@@ -63,7 +63,10 @@ final class BlueskyPostText {
 			if (!$this->validTag($tag)) throw new CommunicationValidationException('publishing_bluesky_invalid_hashtag');
 			$tags[mb_strtolower($tag, 'UTF-8')] ??= '#' . $tag;
 		}
-		if ($tags !== []) $line(implode(' ', $tags));
+		if ($tags !== []) {
+			$text = rtrim($text, "\r\n");
+			$text .= ($text === '' ? '' : "\n\n") . implode(' ', $tags);
+		}
 		if (!mb_check_encoding($text, 'UTF-8') || preg_match('/[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]/', $text)
 			|| strlen($text) > self::MAX_BYTES || preg_match_all('/\X/u', $text) > self::MAX_GRAPHEMES) {
 			throw new CommunicationValidationException('publishing_bluesky_text_invalid');

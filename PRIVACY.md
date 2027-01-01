@@ -26,3 +26,6 @@ Confirmed deletion removes the targeted repository record via the provider
 API, not necessarily third-party copies. The operator must coordinate
 remote withdrawal, ledger erasure, backup retention and app-password
 revocation. No promise of legal compliance or complete remote erasure.
+
+The caption/hashtag paragraph separator changes text formatting only; it
+adds no fields, persistence, recipients or external data processing.
